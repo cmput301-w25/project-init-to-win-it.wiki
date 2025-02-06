@@ -5,3 +5,7 @@ US 01.01.01
 - For the mood event add a required emotional state <br>
 - For the mood event add a optional trigger <br>
 - For the mood event add a optional social situation.<br>
+
+US 01.02.01
+- Add attributes to the mood class to be extended by separate emotions classes <br>
+- Add relevant methods depending on the emotions like impulsiveAction(), cryingAction(), etc. <br>
