@@ -31,3 +31,5 @@ US 01.05.01
 - Edit the details of a given mood(txtview)
 - Change the emoji depending upon the changed mood
 
+US 01.06.01
+- Delete the given mood and update the view
