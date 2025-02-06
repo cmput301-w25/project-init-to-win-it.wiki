@@ -25,6 +25,6 @@ US 01.03.01
 US 01.04.01
 - Implement getters and setters in the parent mood class 
 - Specify attributes for each child mood class (emotions)
-- Display details from the classes in the View
+- Call the attributes of the child class from the parent class.
 
 
