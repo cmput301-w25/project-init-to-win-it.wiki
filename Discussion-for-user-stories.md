@@ -18,3 +18,9 @@ US 01.02.01
 - [ ] shame
 - [ ] surprise
 
+US 01.03.01
+- Add emoticons to depict and distinguish the emotional states in any view
+- Add colors to depict and distinguish the emotional states in any view
+
+
+
