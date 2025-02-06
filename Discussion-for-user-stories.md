@@ -22,5 +22,9 @@ US 01.03.01
 - Add emoticons to depict and distinguish the emotional states in any view
 - Add colors to depict and distinguish the emotional states in any view
 
+US 01.04.01
+- Implement getters and setters in the parent mood class 
+- Specify attributes for each child mood class (emotions)
+- Display details from the classes in the View
 
 
