@@ -8,4 +8,13 @@ US 01.01.01
 
 US 01.02.01
 - Add attributes to the mood class to be extended by separate emotions classes <br>
-- Add relevant methods depending on the emotions like impulsiveAction(), cryingAction(), etc. <br>
+- After parent mood class implemented, relevant methods depending on the emotions like impulsiveAction(), cryingAction(), etc. The members (divided equally) implement the following emotions as a sub-class of mood class:
+- [ ] anger
+- [ ] confusion
+- [ ] disgust
+- [ ] fear
+- [ ] happiness
+- [ ] sadness
+- [ ] shame
+- [ ] surprise
+
