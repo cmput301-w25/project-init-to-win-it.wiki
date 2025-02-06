@@ -27,4 +27,7 @@ US 01.04.01
 - Specify attributes for each child mood class (emotions)
 - Call the attributes of the child class from the parent class.
 
+US 01.05.01
+- Edit the details of a given mood(txtview)
+- Change the emoji depending upon the changed mood
 
