@@ -19,7 +19,7 @@
 | Control creation, updating, and retrieval of participants | ParticipantDb |
 | Retrieve and log participant activity | ParticipantActivity |
 | Interface between the UI and data layer | ParticipantDbConnector |
-| Handle follow/unfollow logic | ParticipantFollowManager |
+| Manage follow and unfollow operations for participants | ParticipantFollowManager |
 | Retrieve followed participants' mood events |  |
 
 
@@ -43,7 +43,7 @@
 
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
-| Manage follow and unfollow operations for participants | Participant |
+| Handle follow/unfollow logic | Participant |
 | Retrieve followed participants' lists | ParticipantDb |
 | Fetch and display followed participants' mood events | ParticipantActivity |
 
