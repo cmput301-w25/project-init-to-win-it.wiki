@@ -4,13 +4,12 @@
 
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
-| Store participant profile information (name, email, profile picture, etc.) | ParticipantDb |
-| Manage and retrieve the participant's mood history | MoodHistory |
-| Handle following and unfollowing other participants | ParticipantFollowManager |
-| Retrieve participant activity logs | ParticipantActivity |
-| Update profile information (e.g., name, password, email) | ParticipantEditActivity |
-| Provide access to participant’s followers and following list | ParticipantDb |
 | Delegate participant-related actions to ParticipantController | ParticipantController |
+| Retrieve the participant's mood history | MoodHistory |
+| Retrieve participant activity logs | ParticipantActivity |
+| Provide access to participant’s followers and following list | ParticipantDb |
+| Store participant profile information (name, email, profile picture, etc.) |  |
+
 
 ## ParticipantController
 
@@ -18,10 +17,11 @@
 |----------------------|------------------|
 | Manage all participant-related actions in the system | Participant |
 | Control creation, updating, and retrieval of participants | ParticipantDb |
-| Handle follow/unfollow logic | ParticipantFollowManager |
-| Retrieve followed participants' mood events | ParticipantFollowManager |
 | Retrieve and log participant activity | ParticipantActivity |
 | Interface between the UI and data layer | ParticipantDbConnector |
+| Handle follow/unfollow logic | ParticipantFollowManager |
+| Retrieve followed participants' mood events |  |
+
 
 ## ParticipantDb
 
@@ -69,7 +69,6 @@
 |----------------------|------------------|
 | Display a list of followers, following, and pending requests | ParticipantDb |
 | Provide a UI to follow/unfollow participants | ParticipantFollowManager |
-| Fetch participant lists from the database | ParticipantDb |
 
 
 
