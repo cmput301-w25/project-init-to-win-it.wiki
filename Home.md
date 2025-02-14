@@ -1,2 +1,7 @@
-- [] Color palette --> background: #203434, cards: linear gradiant #203434 - #5F9A9A
-                   --> text color: #dcbe99, #ffffff
+## 🎨 Color Palette  
+
+- **Background:** `#203434`  
+- **Cards:** `linear-gradient(#203434, #5F9A9A)`  
+- **Text Colors:**  
+  - Primary: `#dcbe99`  
+  - Secondary: `#ffffff`  
