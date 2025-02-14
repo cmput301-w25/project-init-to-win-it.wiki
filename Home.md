@@ -1,1 +1,2 @@
-Welcome to the project-init-to-win-it wiki!
+- [] Color palette --> background: #203434, cards: linear gradiant #203434 - #5F9A9A
+                   --> text color: #dcbe99, #ffffff
