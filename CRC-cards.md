@@ -149,9 +149,9 @@
 | Synchronizes changes once internet is accessible | MoodEditActivity |
 |                                          | MoodController   |
 
-#SysAdmin
+# SysAdmin
 
-##SysAdmin
+## SysAdmin
 
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
