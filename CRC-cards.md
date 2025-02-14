@@ -7,7 +7,7 @@
 | Delegate participant-related actions to ParticipantController | ParticipantController |
 | Retrieve the participant's mood history | MoodHistory |
 | Retrieve participant activity logs | ParticipantActivity |
-| Provide access to participant’s followers and following list | ParticipantDb |
+| Provide access to participant’s followers and following list | ParticipantDB |
 | Store participant profile information (name, email, profile picture, etc.) |  |
 
 
@@ -16,27 +16,27 @@
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
 | Manage all participant-related actions in the system | Participant |
-| Control creation, updating, and retrieval of participants | ParticipantDb |
+| Control creation, updating, and retrieval of participants | ParticipantDB |
 | Retrieve and log participant activity | ParticipantActivity |
-| Interface between the UI and data layer | ParticipantDbConnector |
+| Interface between the UI and data layer | ParticipantDBConnector |
 | Manage follow and unfollow operations for participants | ParticipantFollowManager |
 | Retrieve followed participants' mood events |  |
 
 
-## ParticipantDb
+## ParticipantDB
 
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
 | Store and retrieve participant profile data from a database | Participant |
-| Save, update, and delete participant records | ParticipantDbConnector |
+| Save, update, and delete participant records | ParticipantDBConnector |
 | Retrieve participant’s follower and following lists | ParticipantFollowManager |
 
-## ParticipantDbConnector
+## ParticipantDBConnector
 
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
-| Connect Participant to ParticipantDb | Participant |
-| Handle database queries efficiently | ParticipantDb |
+| Connect Participant to ParticipantDB | Participant |
+| Handle database queries efficiently | ParticipantDB |
 | Ensure data consistency between app and database | |
 
 ## ParticipantFollowManager
@@ -44,14 +44,14 @@
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
 | Handle follow/unfollow logic | Participant |
-| Retrieve followed participants' lists | ParticipantDb |
+| Retrieve followed participants' lists | ParticipantDB |
 | Fetch and display followed participants' mood events | ParticipantActivity |
 
 ## ParticipantActivity
 
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
-| Log participant interactions (e.g., edited profile, changed password, updated mood) | ParticipantDb |
+| Log participant interactions (e.g., edited profile, changed password, updated mood) | ParticipantDB |
 | Store timestamps for each action | Participant |
 | Provide a history of participant interactions | |
 
@@ -60,14 +60,14 @@
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
 | Allow participants to update profile information (name, email, password, etc.) | Participant |
-| Validate and store profile changes | ParticipantDb |
+| Validate and store profile changes | ParticipantDB |
 | Provide UI for editing profile details | |
 
 ## ParticipantFollowerActivity
 
 | **Responsibilities** | **Collaborators** |
 |----------------------|------------------|
-| Display a list of followers, following, and pending requests | ParticipantDb |
+| Display a list of followers, following, and pending requests | ParticipantDB |
 | Provide a UI to follow/unfollow participants | ParticipantFollowManager |
 
 # Mood
@@ -149,5 +149,12 @@
 | Synchronizes changes once internet is accessible | MoodEditActivity |
 |                                          | MoodController   |
 
+#SysAdmin
 
+##SysAdmin
 
+| **Responsibilities** | **Collaborators** |
+|----------------------|------------------|
+| Access all participant information including mood history, follow activity, etc. | Participant |
+| Enforce 65536 byte limit on Photographic images | Mood |
+| Oversee System stability (off-on synchronization) |  |
