@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/2c23cf53-eda1-4dd6-9e03-c54e961aabc2)
+![project_uml](https://github.com/user-attachments/assets/a274b0e5-b4a3-4ac1-981d-18e0debae6db)
